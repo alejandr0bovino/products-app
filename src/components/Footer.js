@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { FiTwitter, FiGithub, FiInstagram } from "react-icons/fi";
+import { FiGithub, FiInstagram } from "react-icons/fi";
+import { FaXTwitter } from "react-icons/fa6";
 import { SiReactos } from "react-icons/si";
 import { RiFacebookCircleLine } from "react-icons/ri";
 
@@ -44,7 +45,7 @@ function Footer() {
           <ul>
             <li>
               <a href="#" className="btn">
-                <FiTwitter size="1.25rem" />
+                <FaXTwitter size="1.25rem" style={{ verticalAlign: 'sub' }}/>
               </a>
             </li>
 
