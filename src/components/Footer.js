@@ -45,7 +45,7 @@ function Footer() {
           <ul>
             <li>
               <a href="#" className="btn">
-                <FaXTwitter size="1.25rem" style={{ verticalAlign: 'sub' }}/>
+                <FaXTwitter size="1.25rem" style={{ marginTop: '-2px' }}/>
               </a>
             </li>
 
